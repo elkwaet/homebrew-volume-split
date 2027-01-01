@@ -1,6 +1,6 @@
 cask "volume-split" do
-  version "0.5"
-  sha256 "c111d551e8ccaf6b538f23a168024b602e221d18e89224f5aad5d451c61ce214"
+  version "0.6"
+  sha256 "bb32287ec30a2cceb6cc2efa0d3c031dd31a1102cc43a62427d11b2644b8590e"
 
   url "https://github.com/elkwaet/Volume-Split-MacOS/releases/download/v#{version}/VolumeSplit-#{version}.zip"
   name "Volume Split"
@@ -36,5 +36,6 @@ cask "volume-split" do
     The first time you lower an application's volume, macOS asks for permission to
     record system audio. Allow it, otherwise the captured sound stays silent.
     You can review it in System Settings > Privacy & Security > Screen & System Audio Recording.
+    The app is not signed with a developer certificate, so macOS may ask again after an update.
   EOS
 end
