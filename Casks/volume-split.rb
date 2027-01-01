@@ -1,6 +1,6 @@
 cask "volume-split" do
-  version "0.3"
-  sha256 "7d024c4ba9b3478d98f4097b48df7d90a9984972d14d0625443ba3e5b5e97a8b"
+  version "0.4"
+  sha256 "29207a1bf6324ab6dea2e977da4eead15883dd051801c7b9f13c38d7830bb311"
 
   url "https://github.com/elkwaet/Volume-Split-MacOS/releases/download/v#{version}/VolumeSplit-#{version}.zip"
   name "Volume Split"
