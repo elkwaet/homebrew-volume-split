@@ -1,6 +1,6 @@
 cask "volume-split" do
-  version "0.7"
-  sha256 "9237d468f0f44a7b93d813d802d159db7e61b74d1ebe2c55196d245a227fd124"
+  version "0.8"
+  sha256 "d2a0e17fab234c9eb0125d3cdbf0e9fe9603b0b12cc73a8280b8e0a94c1d1916"
 
   url "https://github.com/elkwaet/Volume-Split-MacOS/releases/download/v#{version}/VolumeSplit-#{version}.zip"
   name "Volume Split"
@@ -15,12 +15,12 @@ cask "volume-split" do
   # The app needs macOS 14.2 (Core Audio process taps); Homebrew can only express 14.0.
   depends_on macos: ">= :sonoma"
 
-  app "Volume Split.app"
+  app "VolumeSplit.app"
 
   # Volume Split is not notarized: remove the quarantine flag so Gatekeeper does not block it.
   postflight do
     system_command "/usr/bin/xattr",
-                   args: ["-dr", "com.apple.quarantine", "#{appdir}/Volume Split.app"]
+                   args: ["-dr", "com.apple.quarantine", "#{appdir}/VolumeSplit.app"]
   end
 
   uninstall quit: "io.github.elkwaet.VolumeSplit"
